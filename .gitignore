@@ -14,3 +14,8 @@ data/processed/
 
 # Системные файлы
 .DS_Store
+.env
+
+# Локальные файлы Jupyter и Anaconda
+.virtual_documents/
+anaconda_projects/
