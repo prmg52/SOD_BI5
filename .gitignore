@@ -9,12 +9,11 @@ __pycache__/
 .ipynb_checkpoints/
 .pytest_cache/
 
-# Результаты будущих этапов
-data/processed/
+# Результаты других этапов в корне репозитория
+/data/processed/
 
 # Системные файлы
 .DS_Store
-.env
 
 # Локальные файлы Jupyter и Anaconda
 .virtual_documents/
