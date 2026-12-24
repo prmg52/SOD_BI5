@@ -26,7 +26,7 @@ Python, SQL, Git, Flask, Docker, Pandas, Matplotlib.
 **Шаг 1.** Клонировать репозиторий:
 
 ```bash
-git clone git@github.com:prmg52/SOD_BI5.git
+git clone https://github.com/prmg52/SOD_BI5.git
 ```
 
 **Шаг 2.** Перейти в папку проекта:
